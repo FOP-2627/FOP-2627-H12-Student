@@ -1,0 +1,27 @@
+[
+  {
+    "first": ["alpha", "beta", "gamma"],
+    "second": [3, 1, 4],
+    "expected": ["alpha#3", "beta#1", "gamma#4"]
+  },
+  {
+    "first": ["x", "y"],
+    "second": [10, 20, 30, 40],
+    "expected": ["x#10", "y#20"]
+  },
+  {
+    "first": ["north", "east", "south", "west"],
+    "second": [7],
+    "expected": ["north#7"]
+  },
+  {
+    "first": [],
+    "second": [1, 2],
+    "expected": []
+  },
+  {
+    "first": ["solo"],
+    "second": [],
+    "expected": []
+  }
+]

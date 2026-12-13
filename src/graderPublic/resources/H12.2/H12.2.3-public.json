@@ -1,0 +1,27 @@
+[
+  {
+    "description": "natural sciences database",
+    "database": {
+      "students": [
+        {"name": "Yara Okafor", "matnr": 4410263},
+        {"name": "Tomás Herrera", "matnr": 4410518},
+        {"name": "Wei Chen", "matnr": 4411027},
+        {"name": "Ingrid Solberg", "matnr": 4411390},
+        {"name": "Kofi Mensah", "matnr": 4411842},
+        {"name": "Priya Nair", "matnr": 4412075},
+        {"name": "Mateo Rossi", "matnr": 4412433},
+        {"name": "Freya Lindqvist", "matnr": 4412901}
+      ]
+    },
+    "expected": ["Yara Okafor (4410263)", "Tomás Herrera (4410518)", "Wei Chen (4411027)", "Ingrid Solberg (4411390)", "Kofi Mensah (4411842)", "Priya Nair (4412075)", "Mateo Rossi (4412433)", "Freya Lindqvist (4412901)"]
+  },
+  {
+    "description": "a single student",
+    "database": {
+      "students": [
+        {"name": "Kofi Mensah", "matnr": 4411842}
+      ]
+    },
+    "expected": ["Kofi Mensah (4411842)"]
+  }
+]

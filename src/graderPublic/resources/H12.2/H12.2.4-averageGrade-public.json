@@ -1,0 +1,38 @@
+[
+  {
+    "description": "natural sciences database",
+    "database": {
+      "lecturers": ["Prof. Dr. Vesna Marković", "Dr. Henrik Aalto", "Prof. Dr. Amara Eze", "Dr. Julien Moreau"],
+      "modules": [
+        {"name": "Astronomy", "credits": 6, "lectures": [{"name": "Astronomy Lecture", "lecturer": 0, "hours": 4}, {"name": "Astronomy Night Lab", "lecturer": 1, "hours": 2}]},
+        {"name": "Astrophysics", "credits": 8, "lectures": [{"name": "Astrophysics Lecture", "lecturer": 0, "hours": 3}]},
+        {"name": "Botany", "credits": 5, "lectures": [{"name": "Botany Field Trip", "lecturer": 2, "hours": 2}]},
+        {"name": "Cartography", "credits": 4, "lectures": []},
+        {"name": "Geology", "credits": 6, "lectures": [{"name": "Geology Lecture", "lecturer": 3, "hours": 3}, {"name": "Geology Exercise", "lecturer": 3, "hours": 1}]},
+        {"name": "Geophysics", "credits": 7, "lectures": [{"name": "Geophysics Lecture", "lecturer": 1, "hours": 2}]},
+        {"name": "Marine Biology", "credits": 6, "lectures": [{"name": "Marine Biology Lecture", "lecturer": 2, "hours": 3}]},
+        {"name": "Meteorology", "credits": 5, "lectures": []},
+        {"name": "Oceanography", "credits": 6, "lectures": [{"name": "Oceanography Seminar", "lecturer": 2, "hours": 2}]},
+        {"name": "Zoology", "credits": 5, "lectures": [{"name": "Zoology Lecture", "lecturer": 2, "hours": 4}, {"name": "Zoology Lab", "lecturer": 0, "hours": 2}]}
+      ],
+      "students": [
+        {"name": "Yara Okafor", "matnr": 4410263, "modules": [0, 4], "exams": [{"name": "Astronomy Exam", "module": 0, "grade": 1.3}, {"name": "Geology Exam", "module": 4, "grade": 2.7}]},
+        {"name": "Tomás Herrera", "matnr": 4410518, "modules": [1, 6], "exams": [{"name": "Astrophysics Exam", "module": 1, "grade": 2.3}, {"name": "Marine Biology Exam", "module": 6, "grade": 3.0}]},
+        {"name": "Wei Chen", "matnr": 4411027, "modules": [2], "exams": []},
+        {"name": "Ingrid Solberg", "matnr": 4411390, "modules": [5, 8], "exams": [{"name": "Geophysics Exam", "module": 5, "grade": 3.3}, {"name": "Oceanography Exam", "module": 8, "grade": 1.3}]},
+        {"name": "Kofi Mensah", "matnr": 4411842, "modules": [], "exams": []},
+        {"name": "Priya Nair", "matnr": 4412075, "modules": [7, 9, 3], "exams": [{"name": "Meteorology Exam", "module": 7, "grade": 5.0}, {"name": "Zoology Exam", "module": 9, "grade": 4.0}, {"name": "Cartography Exam", "module": 3, "grade": 1.3}]},
+        {"name": "Mateo Rossi", "matnr": 4412433, "modules": [6, 0], "exams": [{"name": "Marine Biology Exam", "module": 6, "grade": 3.7}, {"name": "Astronomy Exam", "module": 0, "grade": 2.3}]},
+        {"name": "Freya Lindqvist", "matnr": 4412901, "modules": [9], "exams": [{"name": "Zoology Exam", "module": 9, "grade": 5.0}]}
+      ]
+    },
+    "expected": [
+      {"student": 0, "average": 2.0},
+      {"student": 1, "average": 2.649999976158142},
+      {"student": 3, "average": 2.299999952316284},
+      {"student": 5, "average": 3.4333333174387612},
+      {"student": 6, "average": 3.0},
+      {"student": 7, "average": 5.0}
+    ]
+  }
+]
